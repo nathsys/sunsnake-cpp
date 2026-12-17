@@ -1,9 +1,11 @@
-# sunsnake
+# sunsnake-cpp
 
-[![CI](https://github.com/nathsys/sunsnake/actions/workflows/ci.yml/badge.svg)](https://github.com/nathsys/sunsnake/actions/workflows/ci.yml)
+[![CI](https://github.com/nathsys/sunsnake-cpp/actions/workflows/ci.yml/badge.svg)](https://github.com/nathsys/sunsnake-cpp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A bitboard chess move generator and perft engine written in C++20.
+
+This is the C++ move generator from the Sunsnake project. The Sunsnake chess engine lives at [nathsys/sunsnake](https://github.com/nathsys/sunsnake).
 
 ## Highlights
 
@@ -30,8 +32,8 @@ Profile guided optimization (see below) adds a further 10 to 15 percent on top o
 Requires CMake 3.21 or newer and a C++20 compiler. Developed and tested on Linux with GCC; other GCC or Clang based Unix like setups should work, Windows/MSVC has not been tried.
 
 ```sh
-git clone https://github.com/nathsys/sunsnake.git
-cd sunsnake
+git clone https://github.com/nathsys/sunsnake-cpp.git
+cd sunsnake-cpp
 cmake --preset release
 cmake --build --preset release
 ./build/release/sunsnake
@@ -79,7 +81,7 @@ Move generation lives entirely in headers under `include/sunsnake/`, wrapped in 
 Add it to a CMake project with `add_subdirectory` or `FetchContent`, then link against `sunsnake::sunsnake`:
 
 ```cmake
-add_subdirectory(sunsnake)
+add_subdirectory(sunsnake-cpp)
 target_link_libraries(my_engine PRIVATE sunsnake::sunsnake)
 ```
 
